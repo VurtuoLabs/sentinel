@@ -171,6 +171,17 @@ force-app/main/default/
 └── aiAuthoringBundles/Sentinel/       # the Sentinel agent (5 sub-agents)
 ```
 
+## Screenshots
+
+Captured from a live org at a 1200px viewport.
+
+| | |
+|---|---|
+| ![Dashboard](docs/screenshots/01-dashboard.png) | ![Trends](docs/screenshots/02-trends.png) |
+| **Dashboard.** The control room. The critical count is the one number readable from across the room. | **Trends.** Real axes, gridlines and labels, with a text alternative for the chart. |
+| ![Team Rollup](docs/screenshots/03-team-rollup.png) | ![Activity Gaps](docs/screenshots/04-activity-gaps.png) |
+| **Team Rollup.** Ranked owners with share of total. No invented deltas. | **Activity Gaps.** Never contacted and went cold, with the records behind each count. |
+
 ## License
 
 [MIT](LICENSE) © 2026 VurtuoLabs
